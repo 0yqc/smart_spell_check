@@ -1,7 +1,7 @@
 from collections import Counter
 from time import sleep
 
-inp = open("input.txt","r")
+inp = open("input.txt", "r")
 dict_be = open("/usr/share/dict/british-english")
 dict_ae = open("/usr/share/dict/american-english")
 
@@ -31,7 +31,7 @@ for inp_word in inp:
 		wrong[inp_word] += 1
 		print(f"🦆: Quack! \"{inp_word}\" is not written that way! This is the {wrong[inp_word]}. time you messed up that word!")
 		total_wrong += 1
-			
+
 inp.close()
 
 wrong = wrong.most_common()
@@ -42,8 +42,19 @@ print(f"🦆: Your most common mistake was \"{wrong[0][0]}\". You managed to wri
 sleep(0.5)
 print(f"🦆: Followed by \"{wrong[1][0]}\" with {wrong[1][1]} wrong occurrences.")
 sleep(0.5)
-print(f"🦆: In total, you made {total_wrong} mistakes in your text. That is an error quote of {int(total_wrong/total*100)}%. Think about that!")
+print(f"🦆: In total, you made {total_wrong} mistakes in your text. That is an error quote of {int(total_wrong / total * 100)}%. Think about that!")
 
-with open("output.txt","w") as out:
+with open("output.txt", "w") as out:
 	for item in reversed(wrong):
 		out.write(f"{item[0]}: {item[1]}\n")
+
+with open("stats.txt", "r") as stats:
+	stimes = int(stats.readline()) + 1
+	stotal = int(stats.readline()) + total
+	stotal_wrong = int(stats.readline()) + total_wrong
+	with open("stats.txt","w") as wstats:
+		wstats.write(f"{stimes}\n{stotal}\n{stotal_wrong}")
+	
+sleep(0.5)
+print(f"🦆: Since I have moved into your laptop, I had to check {stotal} words over {stimes} sessions. Of all words, you made mistakes in {stotal_wrong} words. That is a total error quote of {int(stotal_wrong/stotal*100)}%. I'll be glad to continue being your slave!")
+sleep(0.5)
