@@ -38,6 +38,10 @@ If you want to reset the stats for any reason, all are just stored in `stats.txt
 
 If you want to make the duck say something else, that's the easiest change in code you can do. Just find the `print()` statements starting with the duck emoji. You can change the text to your liking and all stats are included inside these brackets: `{}`. Modify around as you like!
 
+### Changing the Duck Bot
+
+This is a more complicated change. In the end, there is a little LLM-like chat with the holy 🦆. With if/else statements you can just add a new thing the duck can do.
+
 ### Questions?
 
 I'd be more than happy to help you learn what my code does and improve it. Any questions or calls for help can be sent to me at [luna_hagemann@gmx.de](mailto:luna_hagemann@gmx.de?subject=Help with your smart spell check)!
