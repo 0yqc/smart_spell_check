@@ -2,6 +2,8 @@
 
 "nowadays everything is smart, ain't it?" ~ a very wise 🦆 (probably)
 
+Experience: https://codespaces.new/0yqc/smart_spell_check/
+
 Mainly just me wanting to have a spell checker I can customise to my liking using code.
 
 Treats input as one word per line, preprocess everything else previously.
@@ -14,7 +16,7 @@ More to come soon™-ish.
 
 ## New-comers welcome!
 
-### Change dictonaries
+### Change dictionaries
 
 Depending on your OS, you should have dictionary files somewhere. A research can reveal where that is. Copy the path to that file and add it at the top of the document.
 
@@ -24,7 +26,7 @@ For every dictionary, there is three parts in the code:
 2. Adding it to the master Set
 3. Closing the file
 
-If you need more or less dictonaries, you will need to change all three sections accordingly.
+If you need more or less dictionaries, you will need to change all three sections accordingly.
 
 ### Input/Output
 
@@ -44,4 +46,4 @@ This is a more complicated change. In the end, there is a little LLM-like chat w
 
 ### Questions?
 
-I'd be more than happy to help you learn what my code does and improve it. Any questions or calls for help can be sent to me at [luna_hagemann@gmx.de](mailto:luna_hagemann@gmx.de?subject=Help with your smart spell check)!
+I'd be more than happy to help you learn what my code does and improve it. Any questions or calls for help can be sent to me at luna_hagemann@gmx.de!
